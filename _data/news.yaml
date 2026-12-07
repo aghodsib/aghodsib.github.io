@@ -1,3 +1,17 @@
+- date: New Graduate Course (Winter 2027)
+  description: |
+    **Geometry of LLM (STAT 946)**
+
+    I will be offering a new graduate course on the geometry of large language models (LLMs) in Winter 2027.
+
+    The internal representations of an LLM can be viewed as points or vectors in a very high-dimensional space. Despite this high dimensionality, recent research suggests that meaningful information is often organized within much lower-dimensional subspaces or manifolds. Understanding this geometric structure can provide insights into what these models learn, how they process information, and why they behave the way they do.
+
+    For example, recent studies have identified specific directions and subspaces associated with concepts such as truthfulness and behaviours such as refusal. Manipulating these geometric structures can change model behaviour without retraining the entire model. Understanding which structures encode essential information may also help us design smaller, more efficient models while preserving important capabilities and safety properties.
+
+    The course will explore statistical and geometric methods for discovering, analyzing, and interpreting these structures, with applications to model interpretability, representation steering, safety, and model compression.
+
+    Further details and the course outline will be posted soon.
+
 - date: Positions
   description: "We are seeking passionate and motivated PhD students to join our research projects. Learn more on the [Prospective Students](#prospective-students) page."
 
