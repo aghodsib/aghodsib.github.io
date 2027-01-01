@@ -1,0 +1,26 @@
+{
+  "code": "STAT 841 / CM 763",
+  "title": "Statistical Learning - Classification",
+  "term": "Fall 2026",
+  "id": "stat841-fall-2026",
+  "category": "statistical-learning",
+  "featuredLinks": [],
+  "items": [
+    {
+      "title": "Course materials",
+      "kind": "Archive",
+      "actions": [
+        {
+          "label": "Course page",
+          "type": "link",
+          "url": "/courses/stat841/"
+        },
+        {
+          "label": "Lecture slides",
+          "type": "link",
+          "url": "/courses/stat841/#topics"
+        }
+      ]
+    }
+  ]
+}

@@ -8,11 +8,14 @@ layout: default
     <a class="course-back-link" href="{{ '/index.html#teaching' | prepend: site.baseurl }}">
       <i class="fa fa-arrow-left" aria-hidden="true"></i> Teaching
     </a>
-    <p class="course-eyebrow">{{ course.term }}</p>
+    <p class="course-eyebrow">{% if page.archived %}Archived course · {% endif %}{{ course.term }}</p>
     <h2>{{ course.code }}</h2>
     <h3>{{ course.title }}</h3>
     <p class="course-summary">{{ course.description }}</p>
     <div class="course-hero-actions">
+      {% if page.archived and page.current_offering %}
+        <a class="button button-primary" href="{{ page.current_offering | prepend: site.baseurl }}">Go to {{ page.current_term }}</a>
+      {% endif %}
       <a class="button button-primary" href="#topics">{% if course.lecture_schedule %}View lecture schedule{% else %}View topics{% endif %}</a>
       {% if course.outline_url %}
         <a class="button" href="{{ course.outline_url | prepend: site.baseurl }}" target="_blank" rel="noopener noreferrer">
@@ -68,7 +71,11 @@ layout: default
       </div>
       {% endif %}
     </div>
-    <p>This page is the public home for the course topics, slide releases, and assignments. Enrollment-specific information, submissions, deadlines, and grades are maintained in Waterloo Learn.</p>
+    {% if page.archived %}
+      <p>This archive contains the materials for {{ course.term }}. For the current schedule and assignments, visit the <a href="{{ page.current_offering | prepend: site.baseurl }}">{{ page.current_term }} course page</a>.</p>
+    {% else %}
+      <p>This page is the public home for the course topics, slide releases, and assignments. Enrollment-specific information, submissions, deadlines, and grades are maintained in Waterloo Learn.</p>
+    {% endif %}
   </section>
 
   {% if course.teaching_assistants %}
@@ -567,7 +574,7 @@ layout: default
 
   <aside class="course-footer-callout">
     <div>
-      <p class="course-section-kicker">Other current course</p>
+      <p class="course-section-kicker">{% if page.archived %}Also taught in {{ course.term }}{% else %}Other current course{% endif %}</p>
       {% if page.course_key == "stat940" %}
         <h4>STAT 841 / CM 763 — Statistical Learning - Classification</h4>
         <a class="button" href="{{ '/courses/stat841/' | prepend: site.baseurl }}">Visit STAT 841</a>
